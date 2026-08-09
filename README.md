@@ -22,16 +22,6 @@ This project contains basic Python code and small experiments created for learni
 
 - Python  
 
----
-
-## 📂 Project Structure
-
-```
-Python/
-│
-├── basics/
-├── practice/
-└── main.py
 ```
 
 ---
